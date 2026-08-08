@@ -40,55 +40,55 @@ I enjoy working with AWS infrastructure, cloud networking, security, compute, st
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured AWS Projects
 
-## ☁️ Highly Available Two-Tier Web Application on AWS
+### ☁️ [QuickLoan — Scalable Web Application on AWS](https://github.com/sujalphadale12/QuickLoan-Scalable-Web-Application-on-AWS)
 
-A cloud architecture project focused on building a **scalable and highly available web application infrastructure on AWS**.
+A **Highly Available Two-Tier Web Application** deployed on AWS, designed around scalability, load balancing, secure networking and managed database infrastructure.
 
-### AWS Services
+**AWS Services:**
 
-`VPC` `EC2` `RDS` `Application Load Balancer` `Auto Scaling` `NAT Gateway` `Security Groups`
+`VPC` `EC2` `RDS MySQL` `Application Load Balancer` `Auto Scaling` `NAT Gateway` `IAM` `Security Groups`
 
-### What I Worked On
+**Key Highlights:**
 
-* Designed AWS VPC architecture
-* Configured public and private subnets
-* Configured EC2 instances
-* Implemented Application Load Balancer
-* Configured Auto Scaling
-* Configured Amazon RDS
-* Worked with route tables and NAT Gateway
-* Configured security groups
-* Practiced high-availability architecture
+* Designed VPC with public and private subnets
+* Configured Internet Gateway and NAT Gateway
+* Deployed web application on EC2
+* Configured Application Load Balancer
+* Implemented EC2 Auto Scaling
+* Created AMI and Launch Template
+* Connected application with Amazon RDS MySQL
+* Configured security groups and database access
+* Practiced highly available and fault-tolerant architecture
 
-🔗 **[View Project →](YOUR_TWO_TIER_PROJECT_LINK)**
-
----
-
-## 👨‍💼 Employee Onboarding & Contactless Attendance System
-
-A cloud-based employee onboarding and attendance system using **AWS services and facial recognition**.
-
-### AWS Services
-
-`Amazon S3` `Amazon Rekognition` `DynamoDB` `Lambda` `API Gateway` `IAM` `EventBridge` `CloudWatch`
-
-### My Role — AWS Infrastructure
-
-* Created and configured Amazon S3 resources
-* Created Amazon Rekognition Collection
-* Configured DynamoDB resources
-* Created IAM roles and policies
-* Worked with API Gateway
-* Configured AWS event-driven services
-* Worked with S3 events
-* Designed AWS infrastructure
-* Prepared cloud architecture documentation
-
-🔗 **[View Project →](YOUR_EMPLOYEE_PROJECT_LINK)**
+🔗 **[View Repository →](https://github.com/sujalphadale12/QuickLoan-Scalable-Web-Application-on-AWS)**
 
 ---
+
+### 👨‍💼 [Smart Employee Onboarding & Identity Service](https://github.com/sujalphadale12/employee-onboarding)
+
+A **serverless employee onboarding platform** built using AWS Lambda, API Gateway, S3 and DynamoDB, with secure document upload and download using pre-signed URLs.
+
+**AWS Services:**
+
+`AWS Lambda` `API Gateway` `S3` `DynamoDB` `IAM` `CloudWatch`
+
+**Key Highlights:**
+
+* Built serverless employee registration system
+* Created REST APIs using API Gateway
+* Used AWS Lambda with Python for backend logic
+* Stored employee metadata in DynamoDB
+* Used Amazon S3 for document storage
+* Implemented secure S3 pre-signed URLs
+* Configured IAM roles and permissions
+* Worked with CORS configuration
+* Designed cloud-native serverless architecture
+
+**My Role:** AWS Infrastructure & Cloud
+
+🔗 **[View Repository →](https://github.com/sujalphadale12/employee-onboarding)**
 
 # 🛠️ Tech Stack
 
